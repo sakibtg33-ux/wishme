@@ -983,6 +983,30 @@
         textarea { width: 100%; box-sizing: border-box; background: rgba(255,255,255,0.92); border: none; padding: 12px; border-radius: 8px; font-family: 'Hind Siliguri'; margin-bottom: 15px; outline: none; font-size: 1rem; color: #111; }
         .btn { background: linear-gradient(135deg, #ff00de, #00efff); border: none; padding: 12px 30px; color: #fff; font-weight: bold; border-radius: 50px; cursor: pointer; margin-top: 10px; box-shadow: 0 5px 20px rgba(0, 239, 255, 0.4); transition: 0.3s; }
         .btn:hover { transform: scale(1.05); }
+    
+        /* MOBILE_RESPONSIVE */
+        html, body { overflow-x: hidden; }
+        img { max-width: 100%; }
+        @media (max-width: 600px) {
+            .page { padding: 12px 10px; }
+            .glass-card, .foryou-wrapper, .gallery-wrapper, .letter-wrapper, .comment-wrapper { width: 96vw !important; max-width: 96vw !important; padding: 16px 12px !important; box-sizing: border-box; }
+            h1, .intro-title, .tree-title { font-size: clamp(1.5rem, 8vw, 2.2rem) !important; line-height: 1.25; }
+            .foryou-title { font-size: 2.2rem !important; }
+            .btn { width: 100%; max-width: 320px; padding: 14px 18px; font-size: 1rem; }
+            .cards-grid { gap: 10px !important; }
+            .flip-card { height: 150px !important; }
+            .gallery-img, #gallery-img { width: 100% !important; height: auto !important; max-height: 52vh; object-fit: cover; }
+            textarea, input { font-size: 16px !important; width: 100% !important; box-sizing: border-box; }
+            .final-message, .typing-text, #typing-text { font-size: 0.98rem !important; line-height: 1.65; }
+            .signboard { transform: scale(0.82); }
+            .party-scene, .shop-scene, .tree-scene { width: 100% !important; max-width: 96vw; }
+        }
+        @media (max-width: 380px) {
+            .cartoon-char { width: 54px !important; height: 88px !important; }
+            .char-body-svg { width: 54px !important; }
+            .bakery-shop { width: 104px !important; height: 128px !important; }
+            .char-tag { font-size: 0.44rem !important; }
+        }
     </style>
 </head>
 <body onclick="enableMusic()"> 
