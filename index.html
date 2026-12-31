@@ -1043,6 +1043,31 @@
             .cartoon-char { bottom: 26px !important; }
             .char-tag { margin-bottom: 4px; }
         }
+    
+        /* MOBILE_RESPONSIVE_V5 */
+        @media (max-width: 600px) {
+            .story-top-text { padding: 18px 10px 4px !important; position: relative; z-index: 20; }
+            .story-sub { font-size: 0.68rem !important; letter-spacing: 2px !important; }
+            .story-title { font-size: 1.05rem !important; line-height: 1.35 !important; padding: 0 6px; }
+            .story-stage { height: calc(100dvh - 120px) !important; }
+        }
+    
+        /* MOBILE_RESPONSIVE_V6 */
+        @media (max-width: 600px) {
+            .speech-bubble { max-width: 138px !important; min-width: 92px !important; font-size: 0.72rem !important; }
+            #bubble-shop-rakib.show, #bubble-party-f2.show { transform: translateX(-78%) scale(1) translateY(0) !important; }
+            #bubble-riyan.show, #bubble-party-riyan.show { transform: translateX(-30%) scale(1) translateY(0) !important; }
+        }
+    
+        /* MOBILE_RESPONSIVE_V7 */
+        @media (max-width: 600px) {
+            #bubble-rakib.show, #bubble-party-rakib.show { transform: translateX(-22%) scale(1) translateY(0) !important; }
+        }
+    
+        /* TAG_ALIGN_FIX */
+        .cartoon-char { justify-content: flex-end !important; }
+        .char-tag { margin-top: 2px !important; }
+    
     </style>
 </head>
 <body onclick="enableMusic()"> 
@@ -1906,8 +1931,8 @@ Flex✘ পরিবারের প্রতিটা Supporter আজ মন �
                 siamCarryBox.classList.add('visible');
                 f1.classList.add('walking');
                 f2.classList.add('walking');
-                f1.style.right = "30%";
-                f2.style.right = "10%";
+                f1.style.right = "27%";
+                f2.style.right = "8%";
             }, 1800);
 
             setTimeout(() => {
@@ -1931,8 +1956,8 @@ Flex✘ পরিবারের প্রতিটা Supporter আজ মন �
                 statusText.innerText = "চোখ বন্ধ করে সারপ্রাইজ দিতে আনা হচ্ছে... 🙈";
                 riyan.classList.add('walking');
                 rakib.classList.add('walking');
-                riyan.style.left = "28%";
-                rakib.style.left = "12%";
+                riyan.style.left = "27%";
+                rakib.style.left = "8%";
             }, 7800);
 
             setTimeout(() => {
@@ -1954,10 +1979,10 @@ Flex✘ পরিবারের প্রতিটা Supporter আজ মন �
                 bubbleRiyan.classList.remove('show');
                 statusText.innerText = "সবাই মিলে কেক কাটা হচ্ছে! শুভ জন্মদিন! 🎂💥🎈";
                 
-                riyan.style.left = "32%";
-                rakib.style.left = "18%";
-                f1.style.right = "29%";
-                f2.style.right = "14%";
+                riyan.style.left = "29%";
+                rakib.style.left = "12%";
+                f1.style.right = "26%";
+                f2.style.right = "10%";
 
                 knife.classList.add('cutting');
                 cakeIcon.classList.add('spin360');
